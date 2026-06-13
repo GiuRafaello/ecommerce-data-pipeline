@@ -1,0 +1,14 @@
+version: 2
+
+sources:
+  - name: ecommerce_raw
+    database: ecommerce-data-pipeline-499213
+    schema: ecommerce_raw
+    tables:
+      - name: orders
+      - name: products
+      - name: customers
+      - name: meta_ads_campaigns
+      - name: meta_ads_insights
+      - name: bcb_usd_brl
+      - name: sheets_revenue_goals

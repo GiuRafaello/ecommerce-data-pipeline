@@ -1,0 +1,46 @@
+name: raw_data_checkpoint
+config_version: 1.0
+template_name:
+module_name: great_expectations.checkpoint
+class_name: Checkpoint
+run_name_template: '%Y%m%d-%H%M%S-raw-checkpoint'
+expectation_suite_name:
+batch_request: {}
+action_list:
+  - name: store_validation_result
+    action:
+      class_name: StoreValidationResultAction
+  - name: update_data_docs
+    action:
+      class_name: UpdateDataDocsAction
+evaluation_parameters: {}
+runtime_configuration: {}
+validations:
+  - batch_request:
+      datasource_name: bigquery_raw
+      data_asset_name: orders_asset
+      options: {}
+    expectation_suite_name: orders_suite
+  - batch_request:
+      datasource_name: bigquery_raw
+      data_asset_name: products_asset
+      options: {}
+    expectation_suite_name: products_suite
+  - batch_request:
+      datasource_name: bigquery_raw
+      data_asset_name: customers_asset
+      options: {}
+    expectation_suite_name: customers_suite
+  - batch_request:
+      datasource_name: bigquery_raw
+      data_asset_name: meta_ads_insights_asset
+      options: {}
+    expectation_suite_name: meta_ads_insights_suite
+  - batch_request:
+      datasource_name: bigquery_raw
+      data_asset_name: bcb_usd_brl_asset
+      options: {}
+    expectation_suite_name: bcb_usd_brl_suite
+profilers: []
+ge_cloud_id:
+expectation_suite_ge_cloud_id:

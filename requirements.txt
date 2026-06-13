@@ -1,0 +1,11 @@
+dbt-bigquery==1.8.*
+great-expectations==0.18.*
+google-cloud-bigquery==3.*
+pandas==2.*
+faker==25.*
+requests==2.*
+gspread==6.*
+oauth2client==4.*
+apache-airflow-providers-google==10.*
+sqlalchemy-bigquery==1.*
+sqlalchemy==1.4.*

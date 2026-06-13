@@ -1,0 +1,23 @@
+# Credenciais
+include/gcp/*.json
+.env
+
+# Airflow
+logs/
+plugins/__pycache__/
+*.pyc
+**/__pycache__/
+
+# dbt
+dbt/ecommerce_dbt/target/
+dbt/ecommerce_dbt/dbt_packages/
+dbt/ecommerce_dbt/logs/
+dbt/ecommerce_dbt/package-lock.yml
+
+# Great Expectations
+great_expectations/gx/uncommitted/
+
+# Python
+__pycache__/
+*.pyc
+.venv/

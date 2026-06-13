@@ -1,0 +1,12 @@
+ecommerce_dbt:
+  target: dev
+  outputs:
+    dev:
+      type: bigquery
+      method: service-account
+      project: ecommerce-data-pipeline-499213
+      dataset: ecommerce_staging
+      keyfile: /opt/airflow/include/gcp/gcp-credentials.json
+      location: southamerica-east1
+      threads: 4
+      timeout_seconds: 300
